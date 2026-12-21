@@ -448,6 +448,10 @@ class ModuleVisitorStatNewsFaqCounter extends BackendModule
 					'NewsAlias'       => $objNewsAliases->NewsAlias,
 					'NewsArchivTitle' => $objNewsAliases->NewsArchivTitle);
 			}
+			# wenn keine News gefunden wurden
+			return array('PageAlias'       => false,
+				'NewsAlias'       => false,
+				'NewsArchivTitle' => false);
 		}
 		else
 		{

@@ -216,6 +216,12 @@ class ModuleVisitorStatIsotopeProductCounter extends BackendModule
 					'ProductTeaser' => $objIsotopeProduct->ProductTeaser,
 					'ProductName'   => $objIsotopeProduct->ProductName);
 			}
+			# wenn kein Produkt gefunden wurde
+			return array('PageAlias'       => false,
+				'ProductAlias'    => false,
+				'ProductTeaser'   => false,
+				'ProductName'     => false
+			);
 		}
 
 		return array('PageAlias'       => false,
