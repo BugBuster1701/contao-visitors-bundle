@@ -286,12 +286,16 @@ class ModuleVisitorStatEventsCounter extends BackendModule
 					'EventsAlias'       => $objEventsAliases->EventsAlias,
 					'CalendarAlias' => $objEventsAliases->CalendarAlias);
 			}
+			# wenn keine Events gefunden wurden
+			return array('PageAlias'    => false,
+						'EventsAlias'   => false,
+						'CalendarAlias' => false);
 		}
 		else
 		{
-			return array('PageAlias'     => false,
-				'EventsAlias'   => false,
-				'CalendarAlias' => false);
+			return array('PageAlias'    => false,
+						'EventsAlias'   => false,
+						'CalendarAlias' => false);
 		}
 	}
 }
